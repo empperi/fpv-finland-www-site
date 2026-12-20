@@ -18,7 +18,7 @@ Uusi järjestelmä tuo kisailtoihin selkeän kolmivaiheisen rakenteen, joka on l
 
 ### Säännöt ja osallistuminen
 - Kaikki lennot tehdään **TBS Spec** -dronella (oranssi drone), eikä muilla droneilla saa lentää. Asetukset ja ratet tulee säätää kuntoon ennen kisoja.
-- Osallistujien tulee liittyä FPV Finlandin [Discord-palvelimelle](https://discord.gg/3NnCrpdxx) ja käyttää `race`-puhekanavaa kisojen koordinoinnin vuoksi.
+- Osallistujien tulee liittyä FPV Finlandin Discord-palvelimelle (pyydä liittymislinkkiä FPV Finlandin Slackissa) ja käyttää `race`-puhekanavaa kisojen koordinoinnin vuoksi.
 - Kisoista lähetetään live-striimi YouTubessa.
 
 ### Moninpelin toimivuus ja apu alkuun pääsyssä
