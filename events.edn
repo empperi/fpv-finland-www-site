@@ -71,4 +71,26 @@ Videolinkki analoginen tai HDZero.
 Jos ei juuri spekseihin sopivaa kalustoa löydy niin ei haittaa, tule silti mukaan kisaan! Turvallisuussyistä isompia ja tehokkaampia droneja ei valitettavasti sallita. 
 
 Ilmoittautuminen [Google Formsilla](https://forms.gle/yF8tm5rGDJfPBoMF8)
-  "}]
+  "}
+
+ {:date "2026-12-22"
+  :title "Simulaattorikisat: Joulukisat"
+  :desc "
+Kauden ensimmäiset Velocidrone-simulaattorikisat järjestetään tiistaina 22.12.2026 klo 20:30 alkaen. Kisoissa kokeillaan uutta kisaformaattia ja uutta reaaliaikaista tulosseurantaa osoitteessa [simcup.fpvfinland.fi](https://simcup.fpvfinland.fi).
+
+### Aikataulu
+- **Klo 20:30 – Harjoitukset:** Rata julkaistaan klo 20:30, minkä jälkeen on puoli tuntia aikaa harjoitella rataa vapaasti yksinpelinä. Näistä lennoista ei kirjata aikaa listoille.
+- **Klo 21:00 – Aika-ajot:** Siirrytään moninpeliin palvelimelle `fpvfinland`. Osallistujamäärästä riippuen lennetään 4–8 pilotin ryhmissä arviolta 2–6 lähtöä per pilotti.
+- **Klo 21:30 – Kisat:** Pilotit jaetaan aika-ajojen perusteella finaalilohkoihin. Lähtökohtaisesti ajetaan 3–5 lähtöä per finaalilohko ja 4 pilottia kerrallaan (tai 6 pilottia, jos osallistujia on runsaasti). Kisat päättyvät todennäköisesti viimeistään klo 23.
+
+### Säännöt
+- Kaikki lennot tehdään **TBS Spec** -dronella (oranssi drone). Muilla droneilla ei saa lentää. Hoidathan dronen asetukset (ratet jne.) kuntoon ennen kisoja.
+- Kaikkien tulee liittyä FPV Finlandin [Discord-palvelimelle](https://discord.gg/3NnCrpdxx) ja siirtyä `race`-puhekanavalle kisojen koordinoinnin vuoksi.
+
+### Seuranta ja striimi
+- Kisojen tilannetta voi seurata reaaliajassa osoitteessa [simcup.fpvfinland.fi](https://simcup.fpvfinland.fi) (tilanne päivittyy aina pilotin lentäessä portin läpi).
+- Kisoista järjestetään myös YouTubessa live-striimi.
+
+### Muuta
+Lähtökohtaisesti kaikki voivat olla samalla palvelimella koko kisojen ajan. Jos aika-ajojen aikana ilmenee merkittävää lagia, siirrytään varamalliin, jossa vain lentävät pilotit ovat palvelimella (aika-ajoissa 3 lähtöä samoilla piloteilla ennen vaihtoa, kisoissa vain finaalilohkossa olevat pilotit). Jos tarvitset apua Velocidronen custom-karttojen lataamiseen, kysy apua hyvissä ajoin. Moninpeliin liittymisessä autetaan Discordin puhekanavalla ennen kisojen alkua.
+"}]
